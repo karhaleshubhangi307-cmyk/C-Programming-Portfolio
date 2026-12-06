@@ -1,16 +1,47 @@
-## Hi there 👋
+👋 Hi, I'm Shubhangi Karhale
 
-<!--
-**karhaleshubhangi307-cmyk/karhaleshubhangi307-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year CS-DS Engineering Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an engineering student interested in programming, Artificial Intelligence, Data Science, and technology. I enjoy learning new skills, solving problems, and building my programming knowledge through practical projects.
+
+---
+
+💻 About Me
+
+- 🎓 First-Year Computer Science & Data Science Student
+- 🌱 Currently learning C Programming
+- 🤖 Interested in Artificial Intelligence and Data Science
+- 💡 Exploring programming and problem-solving
+- 🚀 Always ready to learn something new
+
+🛠️ Skills & Technologies
+
+- C Programming
+- Git & GitHub
+- Problem Solving
+- AI-Assisted Debugging
+
+📚 Current Learning Goals
+
+- Improving my programming skills
+- Understanding Data Structures
+- Exploring Artificial Intelligence
+- Building practical coding projects
+
+📂 My Projects
+
+- C-Programming-Practice – My C programming practice programs and learning journey.
+
+🌟 My Motto
+
+"Learn, Practice, Improve, and Grow!"
+
+---
+
+🤝 Connect With Me
+
+- GitHub: "@karhaleshubhangi307-cmyk" (https://github.com/karhaleshubhangi307-cmyk)
+
+Thanks for visiting my profile! 💙
