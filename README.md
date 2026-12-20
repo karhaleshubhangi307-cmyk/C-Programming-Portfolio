@@ -45,3 +45,47 @@ I'm an engineering student interested in programming, Artificial Intelligence, D
 - GitHub: "@karhaleshubhangi307-cmyk" (https://github.com/karhaleshubhangi307-cmyk)
 
 Thanks for visiting my profile! 💙
+
+# C Programming Practice
+
+## Student Information
+
+- **Name:** Shubhangi Dnyaneshwar Karhale
+- **Roll No:** 55
+- **Division:** F
+- **Branch:** CSE (Data Science)
+- **College:** DYPCET, Kolhapur
+
+## About This Repository
+
+This repository contains my PPS Self-Learning Module assignments completed using C programming.
+
+## Assignments
+
+### Assignment 1: Debugging C Programs
+- Syntax Error
+- Logical Error
+- Infinite Loop
+
+### Assignment 2: File Handling
+- Writing student data into a file.
+- Reading data using fgets().
+
+### Assignment 3: Multiple Student Records
+- Storing records of three students.
+- Reading records from a file.
+
+### Assignment 4: GitHub Verification
+
+### Assignment 5: AI Code Documentation
+
+## Programming Language
+
+- C Programming
+
+## Learning Outcomes
+
+- Improved C programming skills.
+- Learned file handling.
+- Practiced debugging.
+- Learned GitHub repository management.
